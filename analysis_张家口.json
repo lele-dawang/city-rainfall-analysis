@@ -2,12 +2,12 @@
   "city": "张家口",
   "lat": 40.768,
   "lng": 114.886,
-  "generated_at": "2026-12-01T10:26:17",
+  "generated_at": "2026-12-02T17:16:33",
   "sample_years": 5.0,
   "sample_days": 1826,
   "window": [
-    "2021-12-01",
-    "2026-11-30"
+    "2021-12-02",
+    "2026-12-01"
   ],
   "stats_90d": {
     "total_mm": 70.2,
@@ -16,7 +16,7 @@
     "wet_days": 20,
     "heavy_days": 1,
     "storm_days": 0,
-    "max_dry_streak": 14
+    "max_dry_streak": 15
   },
   "stats_history": {
     "total_mm": 2320.4,
@@ -48,6 +48,6 @@
     "area_ha": 5.0,
     "method": "Q = Psi*q*F, q = P5/24 (24h average approx)"
   },
-  "forecast_7d_mm": 12.3,
+  "forecast_7d_mm": 9.2,
   "disclaimer": "基于近 5 年历史数据(ERA5 再分析)的估算; 正式设计仍须采用当地多年暴雨资料与当地暴雨强度公式 (GB50014-2021)。"
 }
