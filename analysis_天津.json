@@ -2,12 +2,12 @@
   "city": "天津",
   "lat": 39.084,
   "lng": 117.201,
-  "generated_at": "2026-12-08T07:26:11",
+  "generated_at": "2026-12-09T06:29:18",
   "sample_years": 5.0,
   "sample_days": 1826,
   "window": [
-    "2021-12-08",
-    "2026-12-07"
+    "2021-12-09",
+    "2026-12-08"
   ],
   "stats_90d": {
     "total_mm": 104.3,
@@ -48,6 +48,6 @@
     "area_ha": 5.0,
     "method": "Q = Psi*q*F, q = P5/24 (24h average approx)"
   },
-  "forecast_7d_mm": 0.4,
+  "forecast_7d_mm": 0.0,
   "disclaimer": "基于近 5 年历史数据(ERA5 再分析)的估算; 正式设计仍须采用当地多年暴雨资料与当地暴雨强度公式 (GB50014-2021)。"
 }
