@@ -2,21 +2,21 @@
   "city": "天津",
   "lat": 39.084,
   "lng": 117.201,
-  "generated_at": "2026-12-25T02:12:34",
+  "generated_at": "2026-12-26T02:03:14",
   "sample_years": 5.0,
   "sample_days": 1826,
   "window": [
-    "2021-12-25",
-    "2026-12-24"
+    "2021-12-26",
+    "2026-12-25"
   ],
   "stats_90d": {
-    "total_mm": 85.8,
+    "total_mm": 78.5,
     "max_day_mm": 18.7,
     "max_date": "2026-10-17",
-    "wet_days": 24,
+    "wet_days": 23,
     "heavy_days": 0,
     "storm_days": 0,
-    "max_dry_streak": 17
+    "max_dry_streak": 18
   },
   "stats_history": {
     "total_mm": 3445.6,
