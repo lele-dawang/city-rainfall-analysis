@@ -2,12 +2,12 @@
   "city": "北京",
   "lat": 39.904,
   "lng": 116.407,
-  "generated_at": "2026-12-29T04:08:25",
+  "generated_at": "2026-12-30T02:28:41",
   "sample_years": 5.0,
   "sample_days": 1826,
   "window": [
-    "2021-12-29",
-    "2026-12-28"
+    "2021-12-30",
+    "2026-12-29"
   ],
   "stats_90d": {
     "total_mm": 94.9,
@@ -16,7 +16,7 @@
     "wet_days": 14,
     "heavy_days": 0,
     "storm_days": 1,
-    "max_dry_streak": 18
+    "max_dry_streak": 19
   },
   "stats_history": {
     "total_mm": 3357.9,
