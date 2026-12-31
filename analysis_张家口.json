@@ -2,12 +2,12 @@
   "city": "张家口",
   "lat": 40.768,
   "lng": 114.886,
-  "generated_at": "2026-12-30T02:28:40",
+  "generated_at": "2026-12-31T02:14:08",
   "sample_years": 5.0,
   "sample_days": 1826,
   "window": [
-    "2021-12-30",
-    "2026-12-29"
+    "2021-12-31",
+    "2026-12-30"
   ],
   "stats_90d": {
     "total_mm": 70.5,
@@ -16,7 +16,7 @@
     "wet_days": 17,
     "heavy_days": 1,
     "storm_days": 0,
-    "max_dry_streak": 19
+    "max_dry_streak": 20
   },
   "stats_history": {
     "total_mm": 2337.5,
